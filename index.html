@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CampusMate</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>CampusMate</h1>
+    <p>Your Student Life Assistant</p>
+    <h2>My Assignments</h2>
+    <div class="dashboard">
+
+    <div class="counter">
+        <h3>Total Assignments</h3>
+        <p id="totalCount">0</p>
+    </div>
+
+    <div class="counter">
+        <h3>Pending</h3>
+        <p id="pendingCount">0</p>
+    </div>
+
+    <div class="counter">
+        <h3>Completed</h3>
+        <p id="completedCount">0</p>
+    </div>
+
+</div>
+
+<input type="text" id="taskInput" placeholder="Enter assignment name">
+
+<input type="date" id="taskDate">
+
+<button onclick="addTask()">Add Assignment</button>
+
+<div class="filters">
+    <button onclick="filterTasks('all')">All Assignments</button>
+    <button onclick="filterTasks('pending')">Pending</button>
+    <button onclick="filterTasks('completed')">Completed</button>
+</div>
+<div class="sort">
+    <label for="sortOrder">Sort by due date:</label>
+
+    <select id="sortOrder" onchange="sortTasks(this.value)">
+        <option value="asc">Earliest First</option>
+        <option value="desc">Latest First</option>
+    </select>
+</div>
+<ul id="taskList"></ul>
+<script src="script.js"></script>
+</body>
+</html>
