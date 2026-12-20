@@ -1,0 +1,127 @@
+
+/* GENERAL PAGE DESIGN */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f4ff;
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 25px;
+    text-align: center;
+    color: #263b80;
+}
+
+/* HEADINGS */
+h1 {
+    color: #263b80;
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+h2 {
+    color: #263b80;
+    margin-top: 30px;
+}
+
+h3 {
+    font-size: 16px;
+}
+
+/* DASHBOARD */
+.dashboard {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.counter {
+    background-color: white;
+    padding: 15px;
+    border-radius: 12px;
+    flex: 1;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+.counter p {
+    font-size: 26px;
+    font-weight: bold;
+    color: #263b80;
+}
+
+/* INPUT FIELDS */
+input {
+    padding: 12px;
+    margin: 8px;
+    border: 1px solid #b8c5e6;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+/* BUTTONS */
+button {
+    background-color: #263b80;
+    color: white;
+    padding: 11px 16px;
+    margin: 6px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover {
+    background-color: #405bb5;
+}
+
+/* FILTER SECTION */
+.filters {
+    margin-top: 20px;
+}
+
+/* SORT SECTION */
+.sort {
+    margin: 20px;
+}
+
+select {
+    padding: 10px;
+    border-radius: 7px;
+    border: 1px solid #b8c5e6;
+}
+
+/* ASSIGNMENT LIST */
+ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 25px;
+}
+
+li {
+    background-color: white;
+    padding: 15px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.07);
+    overflow-wrap: anywhere;
+}
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 600px) {
+    body {
+        margin: 10px;
+        padding: 12px;
+    }
+
+    .dashboard {
+        flex-direction: column;
+    }
+
+    input {
+        width: 90%;
+    }
+}
+
